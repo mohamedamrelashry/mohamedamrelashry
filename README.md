@@ -1,4 +1,4 @@
-# Hi there, I'm Mohamed Amr 👋
+# Hi there, I'm Mohamed Amr Elashry 👋
 
 ### Full-Stack .NET Developer 
 
